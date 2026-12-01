@@ -1,0 +1,17 @@
+path: ../data/ppe
+
+train: train/images
+val: val/images
+test: test/images
+
+nc: 8
+
+names:
+  0: Gloves
+  1: Hardhat
+  2: Mask
+  3: NO-Hardhat
+  4: NO-Mask
+  5: NO-Safety Vest
+  6: Person
+  7: Safety Vest
