@@ -4,3 +4,5 @@ __pycache__/
 .pytest_cache/
 runs/
 data/dataset/
+reports/annotation_check/
+~$*.xlsx
