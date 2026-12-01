@@ -1,0 +1,16 @@
+model: yolov8n.pt
+data: configs/ppe.yaml
+
+epochs: 20
+imgsz: 320
+batch: 4
+
+seed: 42
+deterministic: true
+
+device: cpu
+workers: 0
+
+project: runs/ppe
+name: e1
+plots: true

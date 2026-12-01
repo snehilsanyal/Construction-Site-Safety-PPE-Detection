@@ -11,3 +11,7 @@ reports/contact_sheets/
 data/prepared/
 data/ppe/
 ppe_dataset.zip
+.venv/
+.ipynb_checkpoints/
+*.zip
+reports/*/weights/last.pt
