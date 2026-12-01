@@ -1,0 +1,2 @@
+images,mean_absolute_error,max_absolute_error,box_mae,box_max_error,score_mae,score_max_error,allclose_images,pt_detections,onnx_detections,same_detection_count_images
+91,1.2629313389949788e-05,0.004547119140625,3.78348917025845e-05,0.004547119140625,2.652404278143132e-08,1.0579824447631836e-05,91,351,351,91
