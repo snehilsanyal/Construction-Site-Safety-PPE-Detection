@@ -1,0 +1,14 @@
+names:
+- Gloves
+- Hardhat
+- Mask
+- NO-Hardhat
+- NO-Mask
+- NO-Safety Vest
+- Person
+- Safety Vest
+nc: 8
+path: /content/dataset/ppe
+test: test/images
+train: train/images
+val: val/images

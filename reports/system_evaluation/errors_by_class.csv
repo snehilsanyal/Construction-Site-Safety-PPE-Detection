@@ -1,0 +1,9 @@
+class,False Negative,False Positive
+Gloves,29,0
+Hardhat,33,13
+Mask,13,4
+NO-Hardhat,28,11
+NO-Mask,40,18
+NO-Safety Vest,42,25
+Person,66,44
+Safety Vest,28,12

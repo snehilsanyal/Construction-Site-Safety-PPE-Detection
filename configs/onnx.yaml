@@ -1,0 +1,10 @@
+model: reports/e2/weights/best.pt
+format: onnx
+imgsz: 416
+batch: 1
+device: cpu
+half: false
+dynamic: false
+simplify: true
+opset: 17
+nms: false

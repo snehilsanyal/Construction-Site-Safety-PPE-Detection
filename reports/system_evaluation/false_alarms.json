@@ -1,0 +1,13 @@
+{
+    "images": 91,
+    "confidence_threshold": 0.25,
+    "matching_iou": 0.5,
+    "TP": 225,
+    "FP": 127,
+    "FN": 279,
+    "critical_misses": 110,
+    "critical_false_positives": 54,
+    "false_alarm_frames": 18,
+    "fp_per_100_frames": 139.56043956043956,
+    "critical_fp_per_100_frames": 59.34065934065934
+}

@@ -1,0 +1,6 @@
+-r requirements.txt
+ultralytics==8.4.224
+pandas
+psutil
+openpyxl
+pytest
