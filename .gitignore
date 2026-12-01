@@ -6,3 +6,6 @@ runs/
 data/dataset/
 reports/annotation_check/
 ~$*.xlsx
+reports/similar_pairs/
+reports/contact_sheets/
+data/prepared/
